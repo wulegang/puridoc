@@ -1,5 +1,5 @@
 # PuriDoc
-PuriDoc—Photo、Word、PPT、Markdown、AI Chat to PDF
+Photos, Word, PPT, Markdown and AI chats — one polished PDF.
 
 **Turn photos, Word, PPT, Markdown and AI chats into one polished PDF.**
 
